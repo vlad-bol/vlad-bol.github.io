@@ -110,6 +110,6 @@ button {
   text-align: center;
   width: 100vw;
   height: 100vh;
-  background-image: url("/i.webp");
+  background-image: url("/img.webp");
   background-size: cover;
 }
